@@ -1,0 +1,395 @@
+/* ==UserStyle==
+@name           Fastmail Catppuccin Macchiato
+@namespace      fastmail-catppuccin-macchiato
+@version        1.0.0
+@description    Catppuccin Macchiato for Fastmail with a blue accent (needs Fastmail's dark appearance)
+@author         luisrslz
+@homepageURL    https://github.com/luisrslz/catppuccin-userstyles
+@supportURL     https://github.com/luisrslz/catppuccin-userstyles/issues
+@updateURL      https://raw.githubusercontent.com/luisrslz/catppuccin-userstyles/main/fastmail-catppuccin-macchiato.user.css
+@license        MIT
+==/UserStyle== */
+
+@-moz-document domain("app.fastmail.com"), domain("beta.fastmail.com") {
+  :root.t-dark {
+    /* palette */
+    --ctp-rosewater: #f4dbd6;
+    --ctp-flamingo: #f0c6c6;
+    --ctp-pink: #f5bde6;
+    --ctp-mauve: #c6a0f6;
+    --ctp-red: #ed8796;
+    --ctp-maroon: #ee99a0;
+    --ctp-peach: #f5a97f;
+    --ctp-yellow: #eed49f;
+    --ctp-green: #a6da95;
+    --ctp-teal: #8bd5ca;
+    --ctp-sky: #91d7e3;
+    --ctp-sapphire: #7dc4e4;
+    --ctp-blue: #8aadf4;
+    --ctp-lavender: #b7bdf8;
+    --ctp-text: #cad3f5;
+    --ctp-subtext1: #b8c0e0;
+    --ctp-subtext0: #a5adcb;
+    --ctp-overlay2: #939ab7;
+    --ctp-overlay1: #8087a2;
+    --ctp-overlay0: #6e738d;
+    --ctp-surface2: #5b6078;
+    --ctp-surface1: #494d64;
+    --ctp-surface0: #363a4f;
+    --ctp-base: #24273a;
+    --ctp-mantle: #1e2030;
+    --ctp-crust: #181926;
+
+    /* change this to use another accent */
+    --ctp-accent: var(--ctp-blue);
+
+    /* theme */
+    --theme-color-header: var(--ctp-crust) !important;
+    --theme-color-headerStop: var(--ctp-crust) !important;
+    --theme-color-header-fg: var(--ctp-text) !important;
+    --theme-color-sidebar: var(--ctp-mantle) !important;
+    --theme-color-sidebar-accent: color-mix(in srgb, var(--ctp-accent) 22%, var(--ctp-mantle)) !important;
+    --theme-color-accent-10: color-mix(in srgb, var(--ctp-accent) 20%, var(--ctp-base)) !important;
+    --theme-color-accent-60: color-mix(in srgb, var(--ctp-accent) 60%, var(--ctp-base)) !important;
+    --theme-color-accent-100: var(--ctp-accent) !important;
+    --theme-color-accent-110: color-mix(in srgb, var(--ctp-accent) 88%, white) !important;
+    --theme-color-accent-120: color-mix(in srgb, var(--ctp-accent) 78%, white) !important;
+
+    /* page */
+    --ui-page-color-bg-backdrop: var(--ctp-mantle) !important;
+    --ui-page-color-bg-backdrop-fade0: rgb(30 32 48 / 0) !important;
+    --ui-page-color-bg: var(--ctp-base) !important;
+    --ui-page-color-bg-fade0: rgb(36 39 58 / 0) !important;
+    --ui-page-color-bg-fade20: rgb(36 39 58 / .2) !important;
+    --ui-page-color-bg-fade40: rgb(36 39 58 / .4) !important;
+    --ui-page-color-bg-fade60: rgb(36 39 58 / .6) !important;
+    --ui-page-color-bg-fade80: rgb(36 39 58 / .8) !important;
+    --ui-page-color-bg-fade90: rgb(36 39 58 / .9) !important;
+    --ui-page-color-bg-fade100: var(--ctp-base) !important;
+    --ui-page-color-bg-hover: var(--ctp-surface0) !important;
+    --ui-page-color-bg-active: var(--ctp-surface1) !important;
+    --ui-page-color-bg-focused: var(--ctp-surface0) !important;
+    --ui-page-color-border: var(--ctp-surface2) !important;
+    --ui-page-color-border-medium: var(--ctp-surface1) !important;
+    --ui-page-color-border-subtle: var(--ctp-surface0) !important;
+    --ui-page-color-fg: var(--ctp-text) !important;
+    --ui-page-color-fg-subtle: var(--ctp-subtext0) !important;
+    --ui-page-color-fg-vsubtle: var(--ctp-overlay2) !important;
+    --ui-page-color-fg-inverse: var(--ctp-base) !important;
+    --ui-page-shadow: 0 3px 12px rgb(24 25 38 / .7) !important;
+    --ui-page-main-shadow: 0 2px 4px rgb(24 25 38 / .5), 0 1px 8px rgb(24 25 38 / .5) !important;
+    --ui-page-scroll-shadow: 0 0 8px 0 rgb(24 25 38 / .7) !important;
+
+    /* status */
+    --ui-critical-color-bg: color-mix(in srgb, var(--ctp-red) 15%, var(--ctp-base)) !important;
+    --ui-critical-color-border: color-mix(in srgb, var(--ctp-red) 50%, var(--ctp-base)) !important;
+    --ui-critical-color-fg: var(--ctp-red) !important;
+    --ui-critical-color-fg-strong: var(--ctp-maroon) !important;
+    --ui-warning-color-bg: color-mix(in srgb, var(--ctp-yellow) 15%, var(--ctp-base)) !important;
+    --ui-warning-color-border: color-mix(in srgb, var(--ctp-yellow) 50%, var(--ctp-base)) !important;
+    --ui-warning-color-fg: var(--ctp-yellow) !important;
+    --ui-warning-color-fg-strong: var(--ctp-yellow) !important;
+    --ui-success-color-bg: color-mix(in srgb, var(--ctp-green) 15%, var(--ctp-base)) !important;
+    --ui-success-color-border: color-mix(in srgb, var(--ctp-green) 50%, var(--ctp-base)) !important;
+    --ui-success-color-fg: var(--ctp-green) !important;
+    --ui-success-color-fg-strong: var(--ctp-green) !important;
+    --ui-informative-color-bg: color-mix(in srgb, var(--ctp-accent) 15%, var(--ctp-base)) !important;
+    --ui-informative-color-bg-selected: color-mix(in srgb, var(--ctp-accent) 35%, var(--ctp-base)) !important;
+    --ui-informative-color-bg-fade0: rgb(51 59 86 / 0) !important;
+    --ui-informative-color-border: color-mix(in srgb, var(--ctp-accent) 50%, var(--ctp-base)) !important;
+    --ui-informative-color-fg: var(--ctp-accent) !important;
+    --ui-informative-color-fg-strong: var(--ctp-lavender) !important;
+    --ui-snooze-color-bg: color-mix(in srgb, var(--ctp-peach) 15%, var(--ctp-base)) !important;
+    --ui-snooze-color-border: color-mix(in srgb, var(--ctp-peach) 50%, var(--ctp-base)) !important;
+    --ui-snooze-color-fg: var(--ctp-peach) !important;
+    --ui-verified-color-fg: var(--ctp-green) !important;
+
+    /* avatars */
+    --ui-avatar-color-fg-1: var(--ctp-lavender) !important;
+    --ui-avatar-color-fg-2: var(--ctp-mauve) !important;
+    --ui-avatar-color-fg-3: var(--ctp-blue) !important;
+    --ui-avatar-color-fg-4: var(--ctp-teal) !important;
+    --ui-avatar-color-fg-5: var(--ctp-green) !important;
+    --ui-avatar-color-fg-6: var(--ctp-green) !important;
+    --ui-avatar-color-fg-7: var(--ctp-peach) !important;
+    --ui-avatar-color-fg-8: var(--ctp-peach) !important;
+    --ui-avatar-color-fg-9: var(--ctp-mauve) !important;
+    --ui-avatar-color-fg-10: var(--ctp-pink) !important;
+    --ui-avatar-color-fg-11: var(--ctp-flamingo) !important;
+    --ui-avatar-color-fg-12: var(--ctp-red) !important;
+    --ui-avatar-color-fg-13: var(--ctp-sapphire) !important;
+    --ui-avatar-color-fg-14: var(--ctp-maroon) !important;
+    --ui-avatar-color-fg-15: var(--ctp-sky) !important;
+    --ui-avatar-color-bg-more: var(--ctp-surface1) !important;
+
+    /* quotes */
+    --ui-quote-color-fg-1: var(--ctp-blue) !important;
+    --ui-quote-color-bg-1: color-mix(in srgb, var(--ctp-blue) 10%, var(--ctp-base)) !important;
+    --ui-quote-color-fg-2: var(--ctp-green) !important;
+    --ui-quote-color-bg-2: color-mix(in srgb, var(--ctp-green) 10%, var(--ctp-base)) !important;
+    --ui-quote-color-fg-3: var(--ctp-maroon) !important;
+    --ui-quote-color-bg-3: color-mix(in srgb, var(--ctp-maroon) 10%, var(--ctp-base)) !important;
+    --ui-quote-color-fg-4: var(--ctp-peach) !important;
+    --ui-quote-color-bg-4: color-mix(in srgb, var(--ctp-peach) 10%, var(--ctp-base)) !important;
+    --ui-quote-color-fg-5: var(--ctp-teal) !important;
+    --ui-quote-color-bg-5: color-mix(in srgb, var(--ctp-teal) 10%, var(--ctp-base)) !important;
+
+    /* icons */
+    --ui-icon-color-stroke: var(--ctp-text) !important;
+    --ui-icon-unread-color-fill-isread: var(--ctp-overlay1) !important;
+    --ui-icon-unread-color-fill-isunread: var(--ctp-accent) !important;
+    --ui-icon-star-color-fill-on: var(--ctp-yellow) !important;
+    --ui-icon-star-color-stroke-on: var(--ctp-yellow) !important;
+    --ui-icon-star-color-stroke-off: var(--ctp-overlay1) !important;
+    --ui-icon-pin-color-fill: var(--ctp-red) !important;
+    --ui-icon-pin-color-stroke: var(--ctp-red) !important;
+    --ui-icon-emoji-color-fill-grey: var(--ctp-overlay2) !important;
+    --ui-icon-emoji-color-fill-yellow: var(--ctp-yellow) !important;
+    --ui-icon-emoji-color-fill-red: var(--ctp-red) !important;
+
+    /* buttons */
+    --ui-button-cta-color-fg: var(--ctp-crust) !important;
+    --ui-button-cta-color-bg-disabled: var(--ctp-overlay0) !important;
+    --ui-button-cta-color-border-focus: var(--ctp-base) !important;
+    --ui-button-cta-color-outline-focus: var(--ctp-lavender) !important;
+    --ui-button-cta-color-danger-bg: var(--ctp-red) !important;
+    --ui-button-cta-color-danger-bg-hover: color-mix(in srgb, var(--ctp-red) 88%, white) !important;
+    --ui-button-cta-color-danger-bg-active: color-mix(in srgb, var(--ctp-red) 78%, white) !important;
+    --ui-button-cta-color-danger-border-focus: var(--ctp-base) !important;
+    --ui-button-cta-color-danger-outline-focus: var(--ctp-red) !important;
+    --ui-button-subtle-color-fg: var(--ctp-subtext0) !important;
+    --ui-button-subtle-color-fg-hover: var(--ctp-text) !important;
+    --ui-button-subtle-color-fg-disabled: var(--ctp-overlay0) !important;
+    --ui-button-subtle-color-bg-hover: rgb(202 211 245 / .1) !important;
+    --ui-button-subtle-color-bg-active: rgb(202 211 245 / .15) !important;
+    --ui-button-subtle-color-border-focus: var(--ctp-accent) !important;
+    --ui-button-subtle-color-outline-focus: var(--ctp-accent) !important;
+    --ui-button-simple-color-fg: var(--ctp-text) !important;
+    --ui-button-simple-color-fg-disabled: var(--ctp-overlay0) !important;
+    --ui-button-simple-color-bg: var(--ctp-surface0) !important;
+    --ui-button-simple-color-bg-hover: var(--ctp-surface1) !important;
+    --ui-button-simple-color-bg-active: var(--ctp-surface2) !important;
+    --ui-button-simple-color-bg-disabled: var(--ctp-base) !important;
+    --ui-button-simple-color-border-disabled: var(--ctp-surface1) !important;
+    --ui-button-simple-color-border-focus: var(--ctp-accent) !important;
+    --ui-button-simple-color-outline-focus: var(--ctp-accent) !important;
+    --ui-button-selected-color-fg: var(--ctp-text) !important;
+    --ui-button-danger-color-fg: var(--ctp-red) !important;
+    --ui-button-danger-color-border-focus: var(--ctp-red) !important;
+    --ui-button-danger-color-outline-focus: var(--ctp-red) !important;
+
+    /* inputs */
+    --ui-input-color-bg: var(--ctp-mantle) !important;
+    --ui-input-color-bg-active: var(--ctp-surface0) !important;
+    --ui-input-color-border: var(--ctp-surface2) !important;
+    --ui-input-color-border-hover: var(--ctp-overlay1) !important;
+    --ui-input-color-border-error: var(--ctp-red) !important;
+    --ui-input-focused-color-border: var(--ctp-accent) !important;
+    --ui-input-focused-color-outline: var(--ctp-accent) !important;
+    --ui-input-focused-color-outline-fade40: color-mix(in srgb, var(--ctp-accent) 40%, transparent) !important;
+    --ui-input-activated-color-fg: var(--ctp-crust) !important;
+    --ui-input-disabled-color-fg: var(--ctp-overlay0) !important;
+    --ui-input-disabled-color-bg: var(--ctp-surface0) !important;
+    --ui-input-disabled-color-border: var(--ctp-surface1) !important;
+    --ui-input-icon-color-stroke: var(--ctp-overlay2) !important;
+    --ui-input-icon-color-stroke-hover: var(--ctp-text) !important;
+    --ui-toggle-color-bg: var(--ctp-overlay0) !important;
+    --ui-toggle-color-bg-disabled: var(--ctp-surface1) !important;
+    --ui-toggle-color-bg-hover: var(--ctp-overlay1) !important;
+
+    /* surfaces */
+    --ui-altsurface-color-bg: var(--ctp-surface0) !important;
+    --ui-altsurface-color-bg-focused: var(--ctp-surface1) !important;
+    --ui-badge-color-bg: var(--ctp-surface1) !important;
+    --ui-badge-color-border-divider: rgb(202 211 245 / .1) !important;
+    --ui-highlight-color-fg: var(--ctp-yellow) !important;
+    --ui-splash-color-stop1: var(--ctp-base) !important;
+    --ui-splash-color-stop2: var(--ctp-crust) !important;
+    --ui-sidebar-color-fg: var(--ctp-text) !important;
+    --ui-sidebar-color-bg-focused: var(--ctp-surface0) !important;
+    --ui-newicon-bg: var(--ctp-yellow) !important;
+    --ui-newicon-fg: var(--ctp-crust) !important;
+    --ui-today-color-bg: color-mix(in srgb, var(--ctp-accent) 14%, var(--ctp-base)) !important;
+    --ui-today-color-border: color-mix(in srgb, var(--ctp-accent) 40%, transparent) !important;
+    --ui-card-color-border: var(--ctp-surface0) !important;
+    --ui-card-shadow: 0 3px 8px rgb(24 25 38 / .5) !important;
+
+    /* notifications and menus */
+    --ui-notification-color-bg: var(--ctp-surface0) !important;
+    --ui-notification-color-fg: var(--ctp-text) !important;
+    --ui-notification-action-color-fg: var(--ctp-text) !important;
+    --ui-notification-action-color-bg: rgb(202 211 245 / .1) !important;
+    --ui-notification-action-color-bg-hover: rgb(202 211 245 / .15) !important;
+    --ui-notification-action-color-bg-active: rgb(202 211 245 / .2) !important;
+    --ui-notification-action-color-bg-disabled: rgb(202 211 245 / .07) !important;
+    --ui-notification-action-color-fg-disabled: rgb(202 211 245 / .7) !important;
+    --ui-layer-color-bg: var(--ctp-mantle) !important;
+    --ui-layer-color-bg-withblur: rgb(30 32 48 / .85) !important;
+    --ui-layer-color-bg-glass: rgb(30 32 48 / .6) !important;
+    --ui-layer-color-border: var(--ctp-surface1) !important;
+    --ui-layer-color-border-divider: var(--ctp-surface0) !important;
+    --ui-bottomtoolbar-icon-color-primary: var(--ctp-subtext0) !important;
+    --ui-bottomtoolbar-icon-color-secondary: var(--ctp-surface2) !important;
+
+    /* misc */
+    --ui-accordian-bg: var(--ctp-surface0) !important;
+    --ui-accordian-bg-done: var(--ctp-mantle) !important;
+    --ui-setupbanner-bg: var(--ctp-mantle) !important;
+    --ui-setupbannertoggle-color-bg: var(--ctp-overlay0) !important;
+    --ui-setupbannertoggle-color-bg-hover: var(--ctp-overlay2) !important;
+    --ui-setupbannertoggle-color-fg: var(--ctp-crust) !important;
+    --ui-setupbannertoggle-color-fg-hover: var(--ctp-crust) !important;
+    --ui-diff-color-bg: color-mix(in srgb, var(--ctp-yellow) 30%, var(--ctp-base)) !important;
+    --ui-pageheader-search-color-border: var(--ctp-surface0) !important;
+    --ui-pageheader-search-color-border-hover: var(--ctp-surface1) !important;
+    --ui-memo-color-bg-stop1: rgb(238 212 159 / .25) !important;
+    --ui-memo-color-bg-stop2: rgb(238 212 159 / .25) !important;
+    --ui-memo-color-fg: var(--ctp-text) !important;
+    --ui-invitationicon-color-bg: var(--ctp-surface0) !important;
+    --ui-drawer-handle-bg: var(--ctp-surface2) !important;
+    --ui-newfeatureicon-color-bg1: color-mix(in srgb, var(--ctp-blue) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg2: color-mix(in srgb, var(--ctp-maroon) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg3: color-mix(in srgb, var(--ctp-sapphire) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg4: color-mix(in srgb, var(--ctp-teal) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg5: color-mix(in srgb, var(--ctp-yellow) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg6: color-mix(in srgb, var(--ctp-lavender) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg7: color-mix(in srgb, var(--ctp-peach) 45%, var(--ctp-base)) !important;
+    --ui-newfeatureicon-color-bg8: color-mix(in srgb, var(--ctp-mauve) 45%, var(--ctp-base)) !important;
+    --ui-featureonboarding-new-bg: var(--ctp-yellow) !important;
+    --ui-featureonboarding-new-border: var(--ctp-surface0) !important;
+    --ui-featureonboarding-header-icon-gradientStop1: color-mix(in srgb, var(--ctp-yellow) 35%, var(--ctp-base)) !important;
+    --ui-featureonboarding-header-icon-gradientStop2: var(--ctp-base) !important;
+    --ui-featuretour-color-fg: var(--ctp-text) !important;
+    --ui-featuretour-color-bg: color-mix(in srgb, var(--ctp-yellow) 20%, var(--ctp-base)) !important;
+    --ui-featuretour-color-border: var(--ctp-surface0) !important;
+
+    scrollbar-color: var(--ctp-surface2) transparent;
+  }
+
+  /* hard-coded colors */
+  html.t-dark {
+    background-color: var(--ctp-crust) !important;
+  }
+  .t-dark ::selection {
+    background-color: color-mix(in srgb, var(--ctp-accent) 35%, transparent);
+  }
+  .t-dark ::highlight(find-result) {
+    background-color: var(--ctp-yellow);
+    color: var(--ctp-crust);
+  }
+  .t-dark ::highlight(find-result-current) {
+    background-color: var(--ctp-peach);
+    color: var(--ctp-crust);
+  }
+  .t-dark .v-PageHeader--dark {
+    color: var(--ctp-text);
+  }
+  .t-dark .v-Page-main {
+    border-color: var(--ctp-surface0) !important;
+  }
+  .t-dark .u-loading::before {
+    background-color: var(--ctp-accent);
+  }
+  .t-dark .u-loading::after {
+    background-color: var(--ctp-lavender);
+  }
+
+  /* illustrations */
+  .t-dark .u-icon-pink,
+  .t-dark .u-icon-pink2 {
+    fill: var(--ctp-pink);
+  }
+  .t-dark .u-icon-purple {
+    fill: var(--ctp-mauve);
+  }
+  .t-dark .u-icon-green {
+    fill: var(--ctp-green);
+  }
+  .t-dark .u-icon-yellow,
+  .t-dark .u-icon-yellow2 {
+    fill: var(--ctp-yellow);
+  }
+  .t-dark .u-icon-blue1 {
+    fill: var(--ctp-blue);
+  }
+  .t-dark .u-icon-strokeblue1 {
+    stroke: var(--ctp-blue);
+  }
+  .t-dark .u-icon-blue2 {
+    fill: var(--ctp-sapphire);
+  }
+  .t-dark .u-icon-strokeblue2 {
+    stroke: var(--ctp-sapphire);
+  }
+  .t-dark .u-icon-blue3 {
+    fill: var(--ctp-sky);
+  }
+  .t-dark .u-icon-strong {
+    fill: var(--ctp-text);
+  }
+
+  /* components */
+  .t-dark .u-steps > li::before,
+  .t-dark .u-steps--nested > li::before {
+    background-color: var(--ctp-surface2);
+    color: var(--ctp-text);
+  }
+  .t-dark .v-ComposeAttachment-progress {
+    background-color: var(--ctp-surface0) !important;
+  }
+  .t-dark .v-Button.is-highlighted::before {
+    background-color: var(--ctp-yellow) !important;
+    outline-color: var(--ctp-base) !important;
+  }
+  .t-dark .v-ButtonStyle-outline {
+    background-color: var(--ctp-surface0) !important;
+    color: var(--ctp-text) !important;
+  }
+  .t-dark .v-Blob-native,
+  .t-dark .v-Blob-audio,
+  .t-dark .v-Blob-image {
+    background-color: var(--ctp-mantle);
+  }
+  .t-dark .v-Blob-image img {
+    border-color: var(--ctp-mantle);
+  }
+  .t-dark .v-PullToRefresh-progress,
+  .t-dark .v-OfflineStatus-bar--progress,
+  .t-dark .v-OfflineStatus-bar--indeterminate,
+  .t-dark .v-OfflineStatus-bar--usage,
+  .t-dark .v-OfflineStorage-circle--usage {
+    background-color: var(--ctp-accent) !important;
+  }
+  .t-dark .v-OfflineStatus-bar--other,
+  .t-dark .v-OfflineStorage-circle--other {
+    background-color: var(--ctp-sapphire) !important;
+  }
+  .t-dark .v-OfflineStorage-circle--free {
+    background-color: var(--ctp-surface2);
+  }
+  .t-dark .v-Icon.i-offlineanimatable .loading-spinner,
+  .t-dark .v-Icon.i-offlineanimatable .ready-tick {
+    stroke: var(--ctp-accent) !important;
+  }
+  .t-dark .v-OfflineStatusButton.has-error::after {
+    border-color: var(--ctp-base) !important;
+  }
+  .t-dark .v-SetupBanner-title {
+    background-image: linear-gradient(90deg, var(--ctp-blue) 10%, var(--ctp-mauve) 110px, var(--ctp-peach) 210px) !important;
+  }
+  .t-dark .v-Page--marketing {
+    background-image: linear-gradient(315deg, var(--ctp-surface0), var(--ctp-base) 50%, var(--ctp-crust));
+    color: var(--ctp-text);
+  }
+
+  /* calendar: today column */
+  .t-dark .v-SpatialCalBodyDay.is-today .v-SpatialCalBodyDay-today {
+    background-color: color-mix(in srgb, var(--ctp-accent) 10%, transparent);
+  }
+
+  /* html mails: fastmail turns white into #1b1e20 inline */
+  .t-dark .v-Message-body [bgcolor="#1b1e20" i],
+  .t-dark .v-Message-body [style*="background"]:is([style*="rgb(27, 30, 32)"], [style*="rgb(27,30,32)"], [style*="#1b1e20" i]):not([style*=" color: rgb(27, 30, 32)"], [style^="color: rgb(27, 30, 32)"]) {
+    background-color: var(--ctp-base) !important;
+  }
+}
