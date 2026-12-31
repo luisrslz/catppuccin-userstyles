@@ -7,6 +7,7 @@
 | Site | Install | Notes |
 | --- | --- | --- |
 | [Fastmail](https://app.fastmail.com) | [Install](https://raw.githubusercontent.com/luisrslz/catppuccin-userstyles/main/fastmail-catppuccin-macchiato.user.css) | Needs Fastmail's dark appearance |
+| [Letterboxd](https://letterboxd.com) | [Install](https://raw.githubusercontent.com/luisrslz/catppuccin-userstyles/main/letterboxd-catppuccin-macchiato.user.css) | |
 
 ## Installation
 
